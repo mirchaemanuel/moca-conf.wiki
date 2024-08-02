@@ -23,3 +23,8 @@ focusing on how these tools can streamline the development process.
 - **Program Scheduling:** Plan and schedule conference programs and sessions.
 
 and why not, a little of AI to help us to manage the conference.
+
+## Application Stages
+
+
+[00: Installing Laravel
