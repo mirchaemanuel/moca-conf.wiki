@@ -26,5 +26,11 @@ and why not, a little of AI to help us to manage the conference.
 
 ## Application Stages
 
-[[00: Installing Laravel]]
+- [[00: Installing Laravel]]
+- [[01: INIT TailwindCSS, Pest, Larapint, PHPStan and Larastan]]
+- [[02: Models]]
+- Filament
+    - [[03: Filament Panel Builder]]
+    - [[04: Filament - Resources]]
+    - [[05: Filament - Vite Hot Reload]]
 
