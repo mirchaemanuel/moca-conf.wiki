@@ -33,4 +33,5 @@ and why not, a little of AI to help us to manage the conference.
     - [[03: Filament Panel Builder]]
     - [[04: Filament - Resources]]
     - [[05: Filament - Vite Hot Reload]]
+    - [[06: Filament - Form Inputs]]
 
