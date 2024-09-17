@@ -1,5 +1,3 @@
-### 07: Filament - Table Builder Basics
-
 FilamentPHP offers a Table Builder package. The Table Builder package is pre-installed with the Panel Builder and allows
 to easily build dynamic tables in the app. 
 
