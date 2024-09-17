@@ -4,6 +4,9 @@ IT IS JUST A DEMO PROJECT FOR THE SPEECH
 
 IT IS STILL UNDER ACTIVE DEVELOPMENT
 
+IT IS NOT THE STATE OF THE ART OF FILAMENT USAGE. THE PURPOSE IS TO INTRODUCE FILAMENT.
+
+
 ## What is it?
 
 Welcome to the moca-conf application repository! This application is designed to help organize conferences, manage  
@@ -34,4 +37,12 @@ and why not, a little of AI to help us to manage the conference.
     - [[04: Filament - Resources]]
     - [[05: Filament - Vite Hot Reload]]
     - [[06: Filament - Form Inputs]]
+    - [[07:  Filament - Table Builder Basics]]
+    - [[08: Filament - Conference Resource]]
+    - [[09: Filament - Speaker Resource]]
+    - [[10 Filament - Talk Resource]]
+    - [[11 Filament - Managing Relationships]]
+    - [[12 Filament - View Page]]
+    - [[13 Tyding Up - Tables and Forms]]
+    - [[14 Filament - Widgets]]
 
