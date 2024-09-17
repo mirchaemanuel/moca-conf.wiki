@@ -90,3 +90,85 @@ create a flexible two columns layout for the Speaker form.
 
 The result:
 <img width="1229" alt="speaker_split_section" src="https://github.com/user-attachments/assets/137836c1-ef96-440f-a8b4-7de585e9cab0">
+
+#### Table tidying
+
+Let's tidy up the Speaker table.
+
+##### Image Column
+
+Images can be easily displayed within your table:
+
+```php
+use Filament\Tables\Columns\ImageColumn;
+ 
+ImageColumn::make('avatar')
+```
+
+I added the `avatar` column to the Speaker table with these options:
+
+```php
+Tables\Columns\ImageColumn::make('avatar')
+    ->toggleable(isToggledHiddenByDefault: false)
+    ->height(120)
+    ->circular(),
+```
+
+
+#### Adding country column to the Speaker model
+
+I've found useful to add the `country` attribute to the Speaker model. So, I'm adding a new migration to add the
+`country` column to the `speakers` table.
+
+```bash
+php artisan make:migration add_country_to_speakers_table
+```
+
+```php
+public function up()
+{
+    Schema::table('speakers', function (Blueprint $table) {
+        $table->string('country')->nullable()->after('last_name');
+    });
+}
+```
+
+Then I'm updating the Speaker resource to include the `country` field in the form and the table.
+
+```php
+Forms\Components\Select::make('country')
+    ->placeholder(__('Select a country'))
+    ->searchable()
+    ->options(
+        Countries::getList(app()->getLocale())
+    ),
+```
+
+```php
+Tables\Columns\TextColumn::make('country')
+    ->searchable(),
+```
+
+Remember to run the migration:
+
+```bash
+php artisan migrate
+```
+
+#### Table Filters: country
+
+I've added a filter to filter the speakers by country. The filter is a select input with the options based on the
+`Country` list.
+
+```php
+ SelectFilter::make('country')
+     ->multiple()
+     ->searchable()
+     ->preload()
+     ->options(
+         Countries::getList(app()->getLocale())
+     ),
+```
+
+The result:
+<img width="1246" alt="speaker_table_country_filter" src="https://github.com/user-attachments/assets/0347db6a-ff74-4848-b274-1eac104a0057">
