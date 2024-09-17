@@ -53,7 +53,7 @@ to allow the selection of only submitted talk.
 ```
 
 The result:
-![talk_table_bulk_actions.png](/docs/images/talk_table_bulk_actions.png)
+<img width="1239" alt="talk_table_bulk_actions" src="https://github.com/user-attachments/assets/5a5f7c19-bb11-411a-bc80-20b633e85167">
 
 #### Column relationships - label
 
